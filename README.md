@@ -9,7 +9,7 @@ I built it as a test project. It writes the email in two ways, so the approaches
 ## The workflow
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Manual trigger] --> B[(Airtable<br/>confirmed and not sent)]
     B --> C[Mark as 'sending']
     C --> D[JavaScript template]
